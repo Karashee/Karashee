@@ -6,7 +6,7 @@
 
 I'm a Computer Science student at Strathmore University with interests in data engineering, business intelligence, backend development, and software systems. I enjoy building practical applications that solve real-world problems, especially around data pipelines, dashboards, automation, and full-stack systems.
 
-- 🔭 **Current Focus:** Data Engineer Intern, working with production reports, data pipelines, SQL, and reporting reliability.
+- 🔭 **Current Focus: Data pipelines, SQL, Power BI
 - 🌱 **Learning & Exploration:** Data Structures & Algorithms, Machine Learning, FastAPI, ETL pipelines, PostgreSQL, and production-grade backend systems.
 - ⚡ **Core Interests:** Data Engineering, Business Intelligence, Backend Development, Databases, Android Development, and Software Engineering.
 
