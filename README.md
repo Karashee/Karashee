@@ -1,6 +1,6 @@
 # Andrew Karanja
 
-Final-year BSc Informatics and Computer Science student at Strathmore University, Nairobi. I build backend systems and data pipelines — mostly Python, SQL, and PostgreSQL.
+Final-year BSc Informatics and Computer Science student at Strathmore University, Nairobi. I've built backend systems and data pipelines — mostly Python, SQL, and PostgreSQL.
 
 
 **Stack:** Python · SQL · PHP · Kotlin · JavaScript · PostgreSQL · FastAPI · Laravel · Power BI · Git
